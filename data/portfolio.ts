@@ -75,6 +75,17 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
+    id: "exp-quadx",
+    role: "Retainer – Technology & Innovation Services",
+    company: "QuadX Labs Private Limited",
+    location: "Location not specified",
+    period: "Dec 2026 – Present",
+    type: "Retainer",
+    description: "Support the department’s technology services and assigned work.",
+    achievements: ["Support the department’s technology services and assigned work."],
+    technologies: []
+  },
+  {
     id: "exp-indux",
     role: "Full Stack Developer Intern",
     company: "Indux Technology",
